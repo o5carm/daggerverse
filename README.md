@@ -14,6 +14,7 @@
 * shell
 * syft
 * terraform
+* version
 * yaml
 
 ## Others modules
